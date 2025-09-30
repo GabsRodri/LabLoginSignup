@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Rimessa</string>
+
+    <string-array name="roles_array">
+        <item>Ciudadano</item>
+        <item>Recolector de encomiendas</item>
+        <item>Asignador de rutas</item>
+    </string-array>
+</resources>
+
